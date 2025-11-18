@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <h1>Task Manager</h1>
+    <form id="new-task-form">
+        <label for="new-task-input">New Task:</label>
+        <input id="new-task-input" type="text">
+        <button type="submit">Add</button>
+    </form>
+    <div id="tasks"></div>
+    <script>
+        window.addEventListener('load', () => {
+            const form = document.querySelector('#new-task-form');
+            const input = document.querySelector('#new-task-input');
+            const list_el = document.querySelector('#tasks');
+
+            function addTask(task, completed) {
+                const task_el = document.createElement('div');
+                task_el.classList.add("task");
+
+                const task_content_el = document.createElement('div');
+                task_content_el.classList.add("content");
+
+                task_el.appendChild(task_content_el);
+
+                const task_input_el = document.createElement('input');
+                task_input_el.classList.add("text");
+                task_input_el.type = 'text';
+                task_input_el.value = task;
+                task_input_el.setAttribute("readonly", "readonly");
+                if (completed) {
+                    task_input_el.classList.add("completed");
+                }
+
+                task_content_el.appendChild(task_input_el);
+
+                const task_action_el =  document.createElement('div');
+                task_action_el.classList.add("actions");
+
+                const task_edit_el = document.createElement("button");
+                task_edit_el.classList.add("edit");
+                task_edit_el.innerHTML ="Edit";
+
+                const task_delete_el = document.createElement("button");
+                task_delete_el.classList.add("delete");
+                task_delete_el.innerHTML ="Delete";
+
+                task_action_el.appendChild(task_edit_el);
+                task_action_el.appendChild(task_delete_el);
+
+                task_el.appendChild(task_action_el);
+
+                const task_checkbox_el = document.createElement("input");
+                task_checkbox_el.type = "checkbox";
+                task_checkbox_el.checked = completed;
+                task_checkbox_el.addEventListener("click", () => {
+                    if (task_checkbox_el.checked) {
+                        task_input_el.classList.add("completed");
+                    } else {
+                        task_input_el.classList.remove("completed");
+                    }
+                }
+            }   
+        } 
+    </script>
+</body>
+</html>
+

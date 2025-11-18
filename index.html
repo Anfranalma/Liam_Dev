@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey-Form</title>
+</head>
+<body>
+    <h1 id="title">Survey Computer Science</h1>
+    <p id="description">A testing website for a form</p>
+    <form action="https://www.freecodecamp.org/survey-form" id="survey-form">
+        <fieldset>
+            <label for="name-label" id="name-label">Name: <input type="text" id="name" name="name" required placeholder="Put your name here"/></label>
+            <label for="email-label" id="email-label">Email: <input type="email" id="email" name="email" required pattern="[a-z0-9]@[a-z0-9].[a-z]{3,0}" placeholder="Put your email address here"/></label>
+            <label for="number-label" id="number-label">Age: <input type="number" id="number" pattern="[0-9]" placeholder="Please only enter numeric values" min="13" max="120"></label>
+            <select name="type-of-work" id="dropdown">
+                <option value="" name="empty">(select a value)</option>
+                <option value="1" name="engineering">Engineering</option>
+                <option value="2" name="marketing">Marketing</option>
+                <option value="3" name="construction">Construction</option>
+                <option value="4" name="medicin">Medicin</option>
+            </select>
+        </fieldset>
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="man"><input type="radio" id="man" name="sex" value="man" checked/> Man</label>
+            <label for="woman"><input type="radio" id="woman" name="sex" value="woman"/> Woman</label>
+        </fieldset>
+        
+        <fieldset>
+            <legend>Marital Status</legend>
+            <label for="single"><input type="checkbox" name="single" value="single" id="single"/> Single</label>
+            <label for="married"><input type="checkbox" name="married" value="married" id="married"> Married</label>
+            <label for="widow"><input type="checkbox" name="widow" value="widow" id="widow"> Widow</label>
+            <label for="not-to"><input type="checkbox" name="not-to" value="not-to" id="not-to"> Prefer not to answer</label>
+        </fieldset> 
+
+        <fieldset>
+            <legend>Aditional Comments</legend>
+            <textarea name="comments" id="comments" cols="30" rows="10"></textarea>
+        </fieldset>
+        <input type="submit" id="submit" value="Submit">
+    </form>
+    <div class="gallery">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/1.jpg" alt="sleeping">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/2.jpg" alt="upside down">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/3.jpg" alt="meditating">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/4.jpg" alt="layer up">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/5.jpg" alt="curious">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/6.jpg" alt="double curious">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/7.jpg" alt="feared and curious">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/8.jpg" alt="atonished">
+        <img src="https://cdn.freecodecamp.org/curriculum/css-photo-gallery/9.jpg" alt="indiferent">
+    </div>
+</body>
+</html>

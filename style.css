@@ -1,0 +1,33 @@
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.content {
+    flex: 1;
+}
+
+.text {
+    width: 100%;
+}
+
+.actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.edit, .delete {
+    margin-left: 10px;
+    cursor: pointer;
+    border: none;
+    padding: 5px 10px;
+    font-size: 16px;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: grey;
+}
